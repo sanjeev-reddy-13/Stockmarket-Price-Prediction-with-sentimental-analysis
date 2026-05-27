@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Build / Distribution
+build/
+dist/
+*.egg-info/
+
+# Machine Learning Models
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Dataset Files
+data/
+datasets/
+*.csv
+
+# Cache
+.cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Docker
+*.tar
+
+# Temporary Files
+temp/
+tmp/
